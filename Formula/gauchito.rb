@@ -1,25 +1,25 @@
 class Gauchito < Formula
   desc "A Lua API to build your own terminal editor"
   homepage "https://github.com/smartinellimarco/gauchito"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/smartinellimarco/gauchito/releases/download/v0.2.0/gauchito-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "5601f8872bd7e6bdd7141e5ca4568fe437c1cae33c2bc0d323a1b3ed7ffc08e4"
+      url "https://github.com/smartinellimarco/gauchito/releases/download/v0.3.0/gauchito-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "b28d7b6099db6999b2fd2fe8eefe32ce7300cf67ab3ecca7c2e72f67188e089e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/smartinellimarco/gauchito/releases/download/v0.2.0/gauchito-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "faa29ea2693ca4b6385b2fe1143a84ef503395ed479a5d3b818ed5a2cb4cbe32"
+      url "https://github.com/smartinellimarco/gauchito/releases/download/v0.3.0/gauchito-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "ccd619ca8983a1baf38c9eb471fc3c7e7bb7e48da2b34a4712932f779fcf6a9a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/smartinellimarco/gauchito/releases/download/v0.2.0/gauchito-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "acbd0883a14e5f022bd33911bd797551697323bd2e65af06932bd157c79b4569"
+      url "https://github.com/smartinellimarco/gauchito/releases/download/v0.3.0/gauchito-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "cac9f115136c50d6157a0f369afad0bbbcf9bb1b0c69c0c09e16a8564d1644d8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/smartinellimarco/gauchito/releases/download/v0.2.0/gauchito-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6dbbf7d884041abdcf079b2a7bd4524f2acd441ac745a7014c6a65e878706b16"
+      url "https://github.com/smartinellimarco/gauchito/releases/download/v0.3.0/gauchito-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "eaec3a698214f7c3a05a670c7fbb65e164f39223bfc12f945e2dc0c094a59af2"
     end
   end
   license "MIT"
